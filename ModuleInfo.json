@@ -1,0 +1,19 @@
+{
+  "Name": "CoconutTree in SMG2",
+  "Author": "Linkmaster2031, gaimerI17",
+  "Description": "What was the point in this object?",
+  "SupportedGames": [
+    "SB4"
+  ],
+  "ModuleData": [
+    {
+      "NameObjFactory": [
+        {
+          "Name": "CoconutTree",
+          "Function": "createExtActor<CoconutTree>",
+          "Include": "CoconutTree.h"
+        }
+      ]
+    }
+  ]
+}
