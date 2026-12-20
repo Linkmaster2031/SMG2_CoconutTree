@@ -1,9 +1,10 @@
-# SMG2_PalmIsland
+# SMG2_CoconutTree
 
-The Sea Slide Galaxy and Loopdeeloop Galaxy floating tree platforms, now in SMG2!
+Do I need to say anything about this object?
 
-Nothing needs to be added into `ProductMapObjDataTable.bcsv`.
 
-You do not have to add anything to `ActionSound.bcsv` for sounds to work properly!
 
-The objects require particles. (Included in the `ParticleData` folder)
+
+
+
+No? We're good? Okay, see y'all in the next port!
